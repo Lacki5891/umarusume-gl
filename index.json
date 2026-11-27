@@ -14,11 +14,6 @@
       "size": 32
     },
     {
-      "path": "RodinWanpakuPro_UmaTl_CAB_c06f9773d387c0724ff6ce8894b31034_646896929968911251.otf",
-      "hash": "a49f0b0da3a2592587de909d1d2c807ac0be0ad951ad7997a219abf30bff53d9",
-      "size": 3317352
-    },
-    {
       "path": "assets/an_texture_sets/as_uMeshParam_fl_champions_logo_11_01_s/desktop.ini",
       "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
       "size": 104
@@ -6871,6 +6866,951 @@
     {
       "path": "assets/story/data/10/desktop.ini",
       "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1001/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1001/storytimeline_111001001.json",
+      "hash": "f02a3ae91cf98fbb70b56718d8c939dcd8a6629bb284a864f1937b460c27c6c7",
+      "size": 461
+    },
+    {
+      "path": "assets/story/data/11/1001/storytimeline_111001002.json",
+      "hash": "eff54d451b73b962260eab9210b882646bbe39937e948914cf6935e056d861b4",
+      "size": 429
+    },
+    {
+      "path": "assets/story/data/11/1001/storytimeline_111001003.json",
+      "hash": "6798b274f60f154a9465f855d978475a193e608a6545a405d3b82df63a930d3b",
+      "size": 328
+    },
+    {
+      "path": "assets/story/data/11/1002/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1002/storytimeline_111002001.json",
+      "hash": "ee3dae69ff6158203bbef0e77b8a20682c999c543c595bc9094b5fb2d2152307",
+      "size": 414
+    },
+    {
+      "path": "assets/story/data/11/1003/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1003/storytimeline_111003001.json",
+      "hash": "7b71dedc4a21d8f6a51eb9b5e2942de9f4c026d2d76537c99b2ea26f3e93a761",
+      "size": 381
+    },
+    {
+      "path": "assets/story/data/11/1003/storytimeline_111003002.json",
+      "hash": "67f7e9956607df3548e7c18712ad18b4526f2230cad38499973425a265c64ba9",
+      "size": 279
+    },
+    {
+      "path": "assets/story/data/11/1004/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1004/storytimeline_111004001.json",
+      "hash": "6b5120c839c3b71c9ade022f3c85d96cf071301f4278d36f2e8f67532857f21c",
+      "size": 716
+    },
+    {
+      "path": "assets/story/data/11/1004/storytimeline_111004002.json",
+      "hash": "5fe3587e2176ea250490cf6819242eaf717033dbbdc77b8af1e84ebe84ed732c",
+      "size": 408
+    },
+    {
+      "path": "assets/story/data/11/1005/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1005/storytimeline_111005001.json",
+      "hash": "60605f8c78041ea6f50326b644f18fc1d0ff5778dabb04739bc5ff3edf63c899",
+      "size": 397
+    },
+    {
+      "path": "assets/story/data/11/1005/storytimeline_111005002.json",
+      "hash": "58425f9e496363f91a0ca4c2775a532b94b85605c6fba4f5ba9f7798ff3e1b47",
+      "size": 443
+    },
+    {
+      "path": "assets/story/data/11/1006/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1006/storytimeline_111006001.json",
+      "hash": "7ec49920c3d3bab560a4740275a3582be6e1ebd51974ff850603fdbe87beac72",
+      "size": 353
+    },
+    {
+      "path": "assets/story/data/11/1006/storytimeline_111006002.json",
+      "hash": "649a133fd979d41ba86201b81027f68708425f5ed4f8e29df2b98af0e5ef3bcd",
+      "size": 373
+    },
+    {
+      "path": "assets/story/data/11/1007/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1007/storytimeline_111007001.json",
+      "hash": "ab65c6c524741abda153fa283e8d88439069917ece9ae86d0075d313a48173fd",
+      "size": 289
+    },
+    {
+      "path": "assets/story/data/11/1007/storytimeline_111007002.json",
+      "hash": "40fbee2d809c167a91afcba61b6ee69b455be368e1830e82b7eb01bda28b60e7",
+      "size": 389
+    },
+    {
+      "path": "assets/story/data/11/1008/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1008/storytimeline_111008001.json",
+      "hash": "5deea333aec0a9539b4676a9dff5fea71d586825268e91e337a3ec6253f6c279",
+      "size": 391
+    },
+    {
+      "path": "assets/story/data/11/1008/storytimeline_111008002.json",
+      "hash": "3a5436499e1b38e9a745933bdad21287486545534cb7084bd613c9f74ac6ab75",
+      "size": 369
+    },
+    {
+      "path": "assets/story/data/11/1009/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1009/storytimeline_111009001.json",
+      "hash": "3fa42ed63ad223d07faad8dd1e0befa661f9dec196407fef4a11b2fce5b3d748",
+      "size": 242
+    },
+    {
+      "path": "assets/story/data/11/1009/storytimeline_111009002.json",
+      "hash": "0c7e3f010c54e05aa2d89031f0ba64ce938703e112f83d2c0aebc50237bf387a",
+      "size": 407
+    },
+    {
+      "path": "assets/story/data/11/1010/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1010/storytimeline_111010001.json",
+      "hash": "85fd2b2fd51e21794136caafde6ce28a6d280165d5552ef9a6b3d9679f4a7e4a",
+      "size": 361
+    },
+    {
+      "path": "assets/story/data/11/1010/storytimeline_111010002.json",
+      "hash": "6df76acf35153fcabbc964dcc8863deca02a586bd32dad354343aa8a59813d47",
+      "size": 421
+    },
+    {
+      "path": "assets/story/data/11/1011/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1011/storytimeline_111011001.json",
+      "hash": "d4f508bd4396ac4bc2fd416856c84d7024ee7df5e56d0b932628a934f2b366b4",
+      "size": 473
+    },
+    {
+      "path": "assets/story/data/11/1011/storytimeline_111011002.json",
+      "hash": "abcaaa434627b388896d31a6e1f2de32284c7258c23e8d649ff26409fc389265",
+      "size": 365
+    },
+    {
+      "path": "assets/story/data/11/1012/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1012/storytimeline_111012001.json",
+      "hash": "f0a9825768c3097a6001f8a49ebe290f9128d239a1b2dbc7dea56395824fc643",
+      "size": 450
+    },
+    {
+      "path": "assets/story/data/11/1013/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1013/storytimeline_111013001.json",
+      "hash": "9790afe3f9229a079577f679f7450962fb9f005d234649bcc9d0f9f7fc2203bb",
+      "size": 420
+    },
+    {
+      "path": "assets/story/data/11/1013/storytimeline_111013002.json",
+      "hash": "38c01a9602c09c62cafa06f984f0b1e0040f04ac005fa978d268bfbfbba42343",
+      "size": 506
+    },
+    {
+      "path": "assets/story/data/11/1013/storytimeline_111013003.json",
+      "hash": "4f3861edc680a00647c7721c1f76267c73b3efacb992eceefa873fd0b115eecf",
+      "size": 362
+    },
+    {
+      "path": "assets/story/data/11/1014/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1014/storytimeline_111014001.json",
+      "hash": "f0646116d603416fe1fc0d1d0d889a42217287963af77e002be876ab5661f234",
+      "size": 370
+    },
+    {
+      "path": "assets/story/data/11/1014/storytimeline_111014002.json",
+      "hash": "465fa9cc2bf8123c204673bea8ffa82f6a6cdbbe3adde659b4130940d9d9c73a",
+      "size": 319
+    },
+    {
+      "path": "assets/story/data/11/1015/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1015/storytimeline_111015001.json",
+      "hash": "0d44dffad2ebcfaa631d5cf2ba904c79c891b0532ea884ac32dfa3d7ab36474c",
+      "size": 517
+    },
+    {
+      "path": "assets/story/data/11/1015/storytimeline_111015002.json",
+      "hash": "71de34e06e79dcc6168f0dfc7b4c7b332dc855cebe0b886368f570870d126d06",
+      "size": 446
+    },
+    {
+      "path": "assets/story/data/11/1016/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1016/storytimeline_111016001.json",
+      "hash": "f6ac238f4c28c8218e657137b0d8a64341e3c646176af587c1e5467b6be49bc1",
+      "size": 333
+    },
+    {
+      "path": "assets/story/data/11/1016/storytimeline_111016002.json",
+      "hash": "bf8788df837eb69ca29677b1c7803fba6136dfe160be4eb586c4037d618f7c09",
+      "size": 415
+    },
+    {
+      "path": "assets/story/data/11/1017/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1017/storytimeline_111017001.json",
+      "hash": "d4f81f35ac6d7b4ed101136a4ec2d32fc1854c10d16236b5b0dec9524d4210ac",
+      "size": 442
+    },
+    {
+      "path": "assets/story/data/11/1017/storytimeline_111017002.json",
+      "hash": "f85a4991a4aa3a3d36b9541cc993c247a8b8dfe6632efc4708b76bbfef8fcb81",
+      "size": 443
+    },
+    {
+      "path": "assets/story/data/11/1018/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1018/storytimeline_111018001.json",
+      "hash": "3a0322ee05b6df54535f1a2e0f17a9e42f354e91c8b5d52c61d43ecbe1ba4cf3",
+      "size": 382
+    },
+    {
+      "path": "assets/story/data/11/1018/storytimeline_111018002.json",
+      "hash": "b323ee2011a675c5c4a164db732f8d5c4193fcba8c23e3e563134eafbc4b3d4a",
+      "size": 402
+    },
+    {
+      "path": "assets/story/data/11/1019/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1019/storytimeline_111019001.json",
+      "hash": "a655f4c1a61db91c21f62d06ce6a83364f08e7e76cbfad99d47b3915f8961afc",
+      "size": 522
+    },
+    {
+      "path": "assets/story/data/11/1019/storytimeline_111019002.json",
+      "hash": "34383f645e33fdea50736c6d3b79afda7f3ee1e50107712867d74453e4fe6090",
+      "size": 495
+    },
+    {
+      "path": "assets/story/data/11/1020/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1020/storytimeline_111020001.json",
+      "hash": "247013628f1ba690f0438cd4faed4d5f4f2e4afc918b0db9b70c34e60234525e",
+      "size": 341
+    },
+    {
+      "path": "assets/story/data/11/1020/storytimeline_111020002.json",
+      "hash": "b0b8211def914fb283c19b5161f80562d80cebc496487ef37966a587eec4a389",
+      "size": 426
+    },
+    {
+      "path": "assets/story/data/11/1021/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1021/storytimeline_111021001.json",
+      "hash": "2f0c744ffd38ec252b456b2976b0c0ead20928738c1b036ace449e881a69a744",
+      "size": 351
+    },
+    {
+      "path": "assets/story/data/11/1021/storytimeline_111021002.json",
+      "hash": "f3c4aa50f7129c80873b6c383acb2adf9006e3f1486cd2f97fcaa8a65bf7a7b9",
+      "size": 430
+    },
+    {
+      "path": "assets/story/data/11/1022/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1022/storytimeline_111022001.json",
+      "hash": "0dfb30d271ff38e447b76845f192327610703f2d5ccd74c55848d58cfb7e5b11",
+      "size": 471
+    },
+    {
+      "path": "assets/story/data/11/1022/storytimeline_111022002.json",
+      "hash": "629df372f1effe02eb7a385efac7a81856b1ca4ea756662273e123e4c66357e1",
+      "size": 381
+    },
+    {
+      "path": "assets/story/data/11/1023/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1023/storytimeline_111023001.json",
+      "hash": "e233eed9ffa5814180d7b3fb9e54742626b585854bb70311b7881dfb4ac7f391",
+      "size": 431
+    },
+    {
+      "path": "assets/story/data/11/1023/storytimeline_111023002.json",
+      "hash": "fb59bbd62c07900d22e59249af188d6ab8b32d44a6882b8aaabcdc413dea5d91",
+      "size": 470
+    },
+    {
+      "path": "assets/story/data/11/1024/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1024/storytimeline_111024001.json",
+      "hash": "38c0ab9a1801658f2516aa5a097b5240ab283377cc72a26df7e6d348218f0246",
+      "size": 364
+    },
+    {
+      "path": "assets/story/data/11/1024/storytimeline_111024002.json",
+      "hash": "ad04ccaca798d4526be76094a80b3a8d3c7488e1d3c400f6e2dcb54afde947df",
+      "size": 413
+    },
+    {
+      "path": "assets/story/data/11/1025/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1025/storytimeline_111025001.json",
+      "hash": "97c6379f1f6bb642d040503e50117116360d9e266d6c8282b253e92841e296c7",
+      "size": 388
+    },
+    {
+      "path": "assets/story/data/11/1026/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1026/storytimeline_111026001.json",
+      "hash": "d78b7303bdec2df212378a91938cb7866b7829603b4d36af10d6e49043c70f0e",
+      "size": 334
+    },
+    {
+      "path": "assets/story/data/11/1026/storytimeline_111026002.json",
+      "hash": "cbdc897b980f18f84d4fb36545357ce9e74ab604d9bd170a84985df9d7449eef",
+      "size": 503
+    },
+    {
+      "path": "assets/story/data/11/1027/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1027/storytimeline_111027001.json",
+      "hash": "3fbe528f918eaf9f50f1b56dc12a37a32e6087e9f82486380cdfbf2c5cb7b61d",
+      "size": 299
+    },
+    {
+      "path": "assets/story/data/11/1027/storytimeline_111027002.json",
+      "hash": "aa03beac5756edc25ddcdd4e0e6bd5a80eca62e23d6f14ac9e3a99b77dac796e",
+      "size": 461
+    },
+    {
+      "path": "assets/story/data/11/1028/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1028/storytimeline_111028001.json",
+      "hash": "d65b8c4a3e915994eda667dd532518c9186cc6a1d7791fc0e87bfa5fa5773202",
+      "size": 379
+    },
+    {
+      "path": "assets/story/data/11/1029/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1029/storytimeline_111029001.json",
+      "hash": "82c133e1f6567346592c3a12e1cbbb802d6d48fcd44a2e21616fac2724cdba9f",
+      "size": 403
+    },
+    {
+      "path": "assets/story/data/11/1030/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1030/storytimeline_111030001.json",
+      "hash": "e102759fe961c1fae1fd7202a32cda0b0cd53dc23d7de6b8a942f3237685138d",
+      "size": 738
+    },
+    {
+      "path": "assets/story/data/11/1030/storytimeline_111030002.json",
+      "hash": "d2df3c026b1d13a9dcfa956211ae1cf2f56f5e5d589dfc150cf733363a755e7f",
+      "size": 424
+    },
+    {
+      "path": "assets/story/data/11/1031/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1031/storytimeline_111031001.json",
+      "hash": "395a645b2c259685b45551d411732944644c0bf7f6adf8124f5d5b4e3b9f160c",
+      "size": 395
+    },
+    {
+      "path": "assets/story/data/11/1031/storytimeline_111031002.json",
+      "hash": "346c6af1345a09518cc5171a60fef9bc87502ec0333ca89f47b6d23d593ed9f0",
+      "size": 423
+    },
+    {
+      "path": "assets/story/data/11/1032/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1032/storytimeline_111032001.json",
+      "hash": "488832705ec5cb8405def0e8f2019d561eb3d7bda45f8a87a96f7cb58bec518d",
+      "size": 406
+    },
+    {
+      "path": "assets/story/data/11/1033/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1033/storytimeline_111033001.json",
+      "hash": "14b912c51ec32abfa98eb7b0e9179454d3965fc3b06f71bb39ebfd5e64ac4602",
+      "size": 325
+    },
+    {
+      "path": "assets/story/data/11/1034/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1034/storytimeline_111034001.json",
+      "hash": "7f3cd55322e45e149f81d7dbaf43e7d45772e370656c2efd67b2ffff6067a9a7",
+      "size": 232
+    },
+    {
+      "path": "assets/story/data/11/1034/storytimeline_111034002.json",
+      "hash": "12e743f4c25e12f1386bbe06297a1658d4c832bdaa1b603dab1d13997c6cf150",
+      "size": 324
+    },
+    {
+      "path": "assets/story/data/11/1035/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1035/storytimeline_111035001.json",
+      "hash": "77af028fc5a222e2d61f9e862db5800ffa3823577a2c9608d7f65abaf1b42b25",
+      "size": 446
+    },
+    {
+      "path": "assets/story/data/11/1035/storytimeline_111035002.json",
+      "hash": "8258ec1e93440573068843dfbd38676a03d8dc7010de9d9cc9c27bcdcd2058e0",
+      "size": 327
+    },
+    {
+      "path": "assets/story/data/11/1036/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1036/storytimeline_111036001.json",
+      "hash": "0b24ef03edc5c083547c39c54ae92e17262b305fdb020815435b02b613349da5",
+      "size": 436
+    },
+    {
+      "path": "assets/story/data/11/1037/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1037/storytimeline_111037001.json",
+      "hash": "02507078c92d28285581fab6e25e33e767865f7683c26f2a53e347be12959e4f",
+      "size": 272
+    },
+    {
+      "path": "assets/story/data/11/1037/storytimeline_111037002.json",
+      "hash": "6a069e8e3441e462e150291b2914a9b49b5fc1b18c55098f5a61c45929169fc2",
+      "size": 367
+    },
+    {
+      "path": "assets/story/data/11/1038/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1038/storytimeline_111038001.json",
+      "hash": "5f099d774602fb6704a11b6705eac47c96adc62caf41c5e5612e806863978ff0",
+      "size": 584
+    },
+    {
+      "path": "assets/story/data/11/1038/storytimeline_111038002.json",
+      "hash": "54293093fcf239760683990b5f0ffae3b4658b2f2c632fe1923fcfa8d48b640f",
+      "size": 349
+    },
+    {
+      "path": "assets/story/data/11/1039/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1039/storytimeline_111039001.json",
+      "hash": "c57bf8f95f2a2ff7388f4dcc4532f963e84831d8748835d4ec32e5332dc3afc5",
+      "size": 393
+    },
+    {
+      "path": "assets/story/data/11/1040/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1040/storytimeline_111040001.json",
+      "hash": "8d77c9ca629c11b6920025c8d84471a397b81b1bd6551615fc7770bd4e41f3cd",
+      "size": 448
+    },
+    {
+      "path": "assets/story/data/11/1040/storytimeline_111040002.json",
+      "hash": "8beaa5a029e621233e54b21c87d1a19fb068469fc51b19f45f791268d80cfca4",
+      "size": 417
+    },
+    {
+      "path": "assets/story/data/11/1041/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1041/storytimeline_111041001.json",
+      "hash": "10eaf2e72dc4d5f65742af7c63fa5b7628ab905331f96c904ec4d7cb3d4102a0",
+      "size": 477
+    },
+    {
+      "path": "assets/story/data/11/1042/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1042/storytimeline_111042001.json",
+      "hash": "4fd1f29c10337cd5ecd535085038ca0096363f92aae250817d68b4f224a5993d",
+      "size": 315
+    },
+    {
+      "path": "assets/story/data/11/1043/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1043/storytimeline_111043001.json",
+      "hash": "21e3eb243e13cd4e7ae413bb9fcc17f4fac2a2474c024dda97fb30a32ba92002",
+      "size": 349
+    },
+    {
+      "path": "assets/story/data/11/1044/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1044/storytimeline_111044001.json",
+      "hash": "e8695cd6fa47609e105498bde69d3d7794bf5f11be7ab962cf8f9080d1cf9836",
+      "size": 338
+    },
+    {
+      "path": "assets/story/data/11/1045/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1045/storytimeline_111045001.json",
+      "hash": "b8b0782473c42851d5e237b24455bce07c2fa2f5a7e00db318071c58a8dc2bf8",
+      "size": 390
+    },
+    {
+      "path": "assets/story/data/11/1045/storytimeline_111045002.json",
+      "hash": "8000e0cb8c34dbe9620bee7aee0c94dc8bea2251cef5933c22452101d5b3b961",
+      "size": 455
+    },
+    {
+      "path": "assets/story/data/11/1046/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1046/storytimeline_111046001.json",
+      "hash": "ff821e6d1e4694cf63a25a04390439977b995ea5d6989e4e15533f8d56fe62ff",
+      "size": 365
+    },
+    {
+      "path": "assets/story/data/11/1046/storytimeline_111046002.json",
+      "hash": "cb1e0d24c054f940a53b495b5ce2bc4c423eace1511e6dcafb6e4446df1711e1",
+      "size": 528
+    },
+    {
+      "path": "assets/story/data/11/1047/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1047/storytimeline_111047001.json",
+      "hash": "28406f18fd21a35988c6bb587d43f51e4898c506f5e20efb614975c89f9e18f9",
+      "size": 286
+    },
+    {
+      "path": "assets/story/data/11/1048/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1048/storytimeline_111048001.json",
+      "hash": "de83989aa7fa18cc34c49d205bb9a6786cb6ca636044d18ee97a21d6d8c13c0a",
+      "size": 343
+    },
+    {
+      "path": "assets/story/data/11/1049/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1049/storytimeline_111049001.json",
+      "hash": "132c191764f1e90bcb50e35b47091222973e2d562daf97534f3b3ebf19a85e25",
+      "size": 332
+    },
+    {
+      "path": "assets/story/data/11/1050/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1050/storytimeline_111050001.json",
+      "hash": "7e8a05592df0a9ed0599fb714643d4595ad3d48f317362dfc7c2d8eb72357c51",
+      "size": 279
+    },
+    {
+      "path": "assets/story/data/11/1050/storytimeline_111050002.json",
+      "hash": "a5f3add53f75949b77c815b4103174cebb0c5871ada671981d8f56fde66c8b59",
+      "size": 254
+    },
+    {
+      "path": "assets/story/data/11/1051/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1051/storytimeline_111051001.json",
+      "hash": "b69f95d4f0841ef604549f5faaadbfb03c3fccdf0b43d765b9883bbd00089d53",
+      "size": 390
+    },
+    {
+      "path": "assets/story/data/11/1052/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1052/storytimeline_111052001.json",
+      "hash": "48b673de525ebc575eef3e6055c32e03392efdbefec774dbc94d44b17dd32304",
+      "size": 497
+    },
+    {
+      "path": "assets/story/data/11/1052/storytimeline_111052002.json",
+      "hash": "d81423923364e7d67ffe0d23016e836d323aafe376040f3036ce9b8b49f0c7a6",
+      "size": 308
+    },
+    {
+      "path": "assets/story/data/11/1053/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1053/storytimeline_111053001.json",
+      "hash": "edeef522953cc8582be9633462f5bd685a191adb4e92b14a71ea77c727f45c36",
+      "size": 306
+    },
+    {
+      "path": "assets/story/data/11/1056/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1056/storytimeline_111056001.json",
+      "hash": "0c214cde03e7618c5dd0a9af4fd09f5064d8300aef7163255fc54bf0c1a36fd0",
+      "size": 422
+    },
+    {
+      "path": "assets/story/data/11/1056/storytimeline_111056002.json",
+      "hash": "f7d35b6fe633c1e7f3a8c48d4d4af15cf348381f8941846d91e7d3ff4c148f32",
+      "size": 511
+    },
+    {
+      "path": "assets/story/data/11/1058/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1058/storytimeline_111058001.json",
+      "hash": "20d7f3d15384f1f8182a93b478c2a2854739ab36a35e44cf779351abfde9aac2",
+      "size": 416
+    },
+    {
+      "path": "assets/story/data/11/1058/storytimeline_111058002.json",
+      "hash": "138fb9b9bcac9e2be4c9b8c19d214f706e5f1124a20c0e72198be61078f113cb",
+      "size": 416
+    },
+    {
+      "path": "assets/story/data/11/1059/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1059/storytimeline_111059001.json",
+      "hash": "f2419e396fbead90722d73768a9b3238260eae54165edd2ab515d020eceb6ddb",
+      "size": 664
+    },
+    {
+      "path": "assets/story/data/11/1059/storytimeline_111059002.json",
+      "hash": "1eb5b7294aa942eb17b691e231ea94116d033b9328faa38624b451e7de112a7b",
+      "size": 628
+    },
+    {
+      "path": "assets/story/data/11/1060/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1060/storytimeline_111060001.json",
+      "hash": "cab51b00a81483d66b52b0fd8753e7440cd155bcd3d29b936383095ca6b0f512",
+      "size": 406
+    },
+    {
+      "path": "assets/story/data/11/1060/storytimeline_111060002.json",
+      "hash": "25d736cde670dc488f9919423c38eee2d7b5e61d9500eba750f685d5abd1a8b0",
+      "size": 451
+    },
+    {
+      "path": "assets/story/data/11/1061/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1061/storytimeline_111061001.json",
+      "hash": "95fda1952c9cc09e2fc4c554c08242c85e71349925b0f3490dcd218a9f825968",
+      "size": 516
+    },
+    {
+      "path": "assets/story/data/11/1061/storytimeline_111061002.json",
+      "hash": "b1505c830a468f0f3a20d71d2bb4063ccb9cc6561a68d640142a03c5941d156b",
+      "size": 446
+    },
+    {
+      "path": "assets/story/data/11/1062/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1062/storytimeline_111062001.json",
+      "hash": "f21b527a6daf3b400221477c55c33724530645401a20d46dff367d27f9658245",
+      "size": 440
+    },
+    {
+      "path": "assets/story/data/11/1064/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1064/storytimeline_111064001.json",
+      "hash": "127619eac88c50b75543b196936632133bad1f9d0c0fe91874e6f3d0527d832b",
+      "size": 452
+    },
+    {
+      "path": "assets/story/data/11/1065/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1065/storytimeline_111065001.json",
+      "hash": "1e118341bf143517b0c39f07b051b11d10a1dad896c8f70133ed3dff5360f7d7",
+      "size": 332
+    },
+    {
+      "path": "assets/story/data/11/1067/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1067/storytimeline_111067001.json",
+      "hash": "de35ea370cac1f5ef22c04068d20c97ca464b7055d62812d27eb1e549bf9093d",
+      "size": 417
+    },
+    {
+      "path": "assets/story/data/11/1067/storytimeline_111067002.json",
+      "hash": "dea3b58190470c1efc5882cd644fa4b6366cebc312807aa9b7ede5c533273536",
+      "size": 417
+    },
+    {
+      "path": "assets/story/data/11/1068/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1068/storytimeline_111068001.json",
+      "hash": "f3e6059453f46eccce8ef55a3c2b6b5368c9530a7e2b6bf56074b955bc14b67b",
+      "size": 452
+    },
+    {
+      "path": "assets/story/data/11/1068/storytimeline_111068002.json",
+      "hash": "be8670f950e48ee74e88a92a139f08fd66cd04651997f6414c3eab30397c82a9",
+      "size": 373
+    },
+    {
+      "path": "assets/story/data/11/1069/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1069/storytimeline_111069001.json",
+      "hash": "c56e7a0fa4fde5a076f3007b5f8c381db89b85d216e006ba235e75a7749506ab",
+      "size": 460
+    },
+    {
+      "path": "assets/story/data/11/1071/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1071/storytimeline_111071001.json",
+      "hash": "dcba01a4790dddcc606d1027853faa16dce0a110f6409c5d1fd5fdac7d4c2e88",
+      "size": 495
+    },
+    {
+      "path": "assets/story/data/11/1072/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1072/storytimeline_111072001.json",
+      "hash": "636d90861fc73f96f5a94bf792f041f729904ee50254dcc3da93c8694fdad0a5",
+      "size": 314
+    },
+    {
+      "path": "assets/story/data/11/1074/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1074/storytimeline_111074001.json",
+      "hash": "8ba34c5b29ae398a10a734f2890515ce287d6cce3c6713385aee23f4f7f3e83a",
+      "size": 347
+    },
+    {
+      "path": "assets/story/data/11/1078/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1078/storytimeline_111078001.json",
+      "hash": "42cfe56b936f8ba83d5f18a59a1af9a3a210b0053eb6b6a4406a4940e8f38604",
+      "size": 372
+    },
+    {
+      "path": "assets/story/data/11/1087/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1087/storytimeline_111087001.json",
+      "hash": "a8eed15079c7f59637fe9cb072989067d277f51b199816a6f39c74ec70a79181",
+      "size": 262
+    },
+    {
+      "path": "assets/story/data/11/1098/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1098/storytimeline_111098001.json",
+      "hash": "354b8eef5d50657c0ffdaa368462f0f3139c20b19a09551f8428cdc78fa70f84",
+      "size": 416
+    },
+    {
+      "path": "assets/story/data/11/1099/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1099/storytimeline_111099001.json",
+      "hash": "9b5152c45e1be1a9afa1c9dbe4c7d0410e4c86d13d6d8765cfb3dc51b66a2dee",
+      "size": 385
+    },
+    {
+      "path": "assets/story/data/11/1100/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
+      "size": 104
+    },
+    {
+      "path": "assets/story/data/11/1100/storytimeline_111100001.json",
+      "hash": "2f181b27ac49603ff1f46c6cf89ace7e065a8918290692e31d1e2bccbf939acd",
+      "size": 388
+    },
+    {
+      "path": "assets/story/data/11/desktop.ini",
+      "hash": "a67a3a0540cbe2521f839e6f8f01ce5cbd2f7856c98aeaea1ffdc183d9e21c3a",
       "size": 104
     },
     {
@@ -34195,8 +35135,8 @@
     },
     {
       "path": "character_system_text_dict.json",
-      "hash": "3e1a597adb77f804b04083b7e03e235a0d0f89bae8ba6e31c31238ae810a851a",
-      "size": 2106523
+      "hash": "e4a4298ad1e791df5639128736ce361b8df490a2ebaa104ed76784640345d123",
+      "size": 2126584
     },
     {
       "path": "config.json",
@@ -34240,8 +35180,8 @@
     },
     {
       "path": "localize_dict.json",
-      "hash": "e1f0a41008e08feca25a45bdcac54be3454d44c426f9f0b2103f0e8268fd99d4",
-      "size": 309204
+      "hash": "df47db33c0943f0481c4930e8bf8942e9d5ae352698a8e5bb732d7f374056b62",
+      "size": 309864
     },
     {
       "path": "race_jikkyo_comment_dict.json",
@@ -34260,8 +35200,8 @@
     },
     {
       "path": "text_data_dict.json",
-      "hash": "89daf88abcd8008fec701ab0c45a7cb694c728c5cb7ea2a981e8f1a24465605d",
-      "size": 3490346
+      "hash": "414ff8182a3b631d9bc62e07e6ceca892e9152b5258cacc1740e270c6f89c9b5",
+      "size": 3582345
     }
   ]
 }
