@@ -4,16 +4,6 @@
   "zip_dir": "umarusume-gl-main/localized_data",
   "files": [
     {
-      "path": ".vscode/desktop.ini",
-      "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
-      "size": 104
-    },
-    {
-      "path": ".vscode/settings.json",
-      "hash": "c3668324d4aea03bb37071e23afcf35a737c1b437ccffea3f0deecb2be885c71",
-      "size": 32
-    },
-    {
       "path": "assets/an_texture_sets/as_uMeshParam_fl_champions_logo_11_01_s/desktop.ini",
       "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
       "size": 104
@@ -35865,8 +35855,8 @@
     },
     {
       "path": "character_system_text_dict.json",
-      "hash": "0cf79080289796da6a3e906164e55b0eda3f8057de774c4802fa6e546d694ae3",
-      "size": 2229620
+      "hash": "06053fa4313cca5b6c3101c1512d4f6a0419a4e36fdd40a3f14a100219ed14b1",
+      "size": 2229452
     },
     {
       "path": "config.json",
@@ -35930,8 +35920,8 @@
     },
     {
       "path": "text_data_dict.json",
-      "hash": "d5ed9cf429c42ca808d344f26e5341f26af5757075dcff9d8d0a3ea7cc42c277",
-      "size": 3681680
+      "hash": "99412a7ec070b8d80c603cdd9189f90be2e8360ab8494e71b83c849906660113",
+      "size": 3681837
     }
   ]
 }
