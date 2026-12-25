@@ -31039,6 +31039,31 @@
       "size": 104
     },
     {
+      "path": "assets/textures/gacha/supportname/rarity_3/gacha_supportname_30067_03.png",
+      "hash": "846d442e055d59fb796b9f4cd28fa264647652dfa10f8729da26b0cff21225f2",
+      "size": 311552
+    },
+    {
+      "path": "assets/textures/gacha/supportname/rarity_3/gacha_supportname_30081_03.png",
+      "hash": "280fec6dc22f041dd90b9ca686294a37aac73d89b0a205fa0d36c793e63c78cb",
+      "size": 302845
+    },
+    {
+      "path": "assets/textures/gacha/supportname/rarity_3/gacha_supportname_30137_03.png",
+      "hash": "57590182b36fd1d9026feb3cea26ce1afc96399ff0769a35dc0660f270adeb0b",
+      "size": 273375
+    },
+    {
+      "path": "assets/textures/gacha/supportname/rarity_3/gacha_supportname_30180_03.png",
+      "hash": "1a64e4cd04de8adc9a5cbfa951f972f84d90f806ff855970fb4f0f6c0474b7cc",
+      "size": 307738
+    },
+    {
+      "path": "assets/textures/gacha/supportname/rarity_3/gacha_supportname_30241_03.png",
+      "hash": "e4cba8a4a1e09e5bb488aa7f2f790f48dd6d1773492da5f913852e6a1ae8dbec",
+      "size": 263917
+    },
+    {
       "path": "assets/textures/gachaselect/30057/desktop.ini",
       "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
       "size": 104
