@@ -31854,6 +31854,11 @@
       "size": 875935
     },
     {
+      "path": "assets/textures/outgame/comic/tex_comic_1017_02.png",
+      "hash": "5529a138f3691bc899d75a30ea9218ad591db08d617c6a9ea6e24c425431233e",
+      "size": 1600594
+    },
+    {
       "path": "assets/textures/outgame/comic/tex_comic_1018_01.png",
       "hash": "4ba32d552a9ec45647c3bc8eaf8fae1adc3192dee667930b00d74a19fb759b95",
       "size": 1004140
@@ -31897,6 +31902,11 @@
       "path": "assets/textures/outgame/comic/tex_comic_1025_01.png",
       "hash": "be0d5658ceb0d2864114ea86643a2421444baabfa1e7ea9a95a605c3c7f62376",
       "size": 974290
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_1025_02.png",
+      "hash": "55e3ce734e6c131bb04584a27bbfb4e46d52b78bc174a1681a413b52643d97e6",
+      "size": 1555190
     },
     {
       "path": "assets/textures/outgame/comic/tex_comic_1026_01.png",
@@ -32209,14 +32219,39 @@
       "size": 1015087
     },
     {
+      "path": "assets/textures/outgame/comic/tex_comic_1078_01.png",
+      "hash": "63e6702e57ec0f820e96eacb239ddecdf6fd2457f4627e82a8ba220282d8a2a2",
+      "size": 1724657
+    },
+    {
       "path": "assets/textures/outgame/comic/tex_comic_1083_01.png",
       "hash": "95142b488ec4553cf05bd02b6d10ce0e276e1819d33577dd0354cafe0d9ad32e",
       "size": 882219
     },
     {
+      "path": "assets/textures/outgame/comic/tex_comic_1084_01.png",
+      "hash": "eced4e850e270aa976b7567fe6f0bd8378a2ef746748be561b10bd3425a505b6",
+      "size": 1566784
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_1085_01.png",
+      "hash": "0713f78c11cc54456bbb9325f23f26560c7b24b5ab5bd51ac2dc3b2c7ec793be",
+      "size": 1633660
+    },
+    {
       "path": "assets/textures/outgame/comic/tex_comic_1086_01.png",
       "hash": "39c14bfce59c45346e8b6237b881709009dd1e6b63d68037c765cf328b039dac",
       "size": 1239235
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_1087_01.png",
+      "hash": "ae354ba994ed21cbf80f91f31622a2a399bfaba240f73640507142e3b7669e11",
+      "size": 1465728
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_1093_01.png",
+      "hash": "dd7f8630d4025acb26a6580b6ec7c1f247a94ac4d0d57f15cb94240e184eed5f",
+      "size": 1403824
     },
     {
       "path": "assets/textures/outgame/comic/tex_comic_1094_01.png",
@@ -32574,6 +32609,11 @@
       "size": 8
     },
     {
+      "path": "assets/textures/outgame/comic/tex_comic_thumb_1017_02.png",
+      "hash": "4261ee9e942508e2d956e0e3faa52a5b4ac10f4bf8930f32688951b9cb8764c9",
+      "size": 259851
+    },
+    {
       "path": "assets/textures/outgame/comic/tex_comic_thumb_1018_01.diff.png",
       "hash": "c7a54c1be6a40c48d008bcf784330e6c6d39d5f8ecf44bd99d78145c0a1b579d",
       "size": 177790
@@ -32697,6 +32737,11 @@
       "path": "assets/textures/outgame/comic/tex_comic_thumb_1025_01.png.srchash",
       "hash": "35166cfcc675cc2be24a5086fe8fd5aaba61e0335bf2f65d5578e558fa80e861",
       "size": 8
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_thumb_1025_02.png",
+      "hash": "a873fbef260af9d47a9c25787ac326c0a4aacaccf1cf85834b821d5724b3b0e4",
+      "size": 256652
     },
     {
       "path": "assets/textures/outgame/comic/tex_comic_thumb_1026_01.diff.png",
@@ -33464,14 +33509,39 @@
       "size": 183691
     },
     {
+      "path": "assets/textures/outgame/comic/tex_comic_thumb_1078_01.png",
+      "hash": "f4f1e968bf63f73ba5dc0d9579cafe41c447c5bdc139c74c01d0cc58da3e8e6c",
+      "size": 276686
+    },
+    {
       "path": "assets/textures/outgame/comic/tex_comic_thumb_1083_01.png",
       "hash": "8b073c98154a3840e307c58ba15f683932e1b01816d70d99d204153c45484ac8",
       "size": 161928
     },
     {
+      "path": "assets/textures/outgame/comic/tex_comic_thumb_1084_01.png",
+      "hash": "195ea88ff95216430b63f601bff2cc533fbdeb0f1cc03f79ff84c38d0b38d8d2",
+      "size": 253383
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_thumb_1085_01.png",
+      "hash": "65804541b17b61e62cb4f3d37d3134ea45c72d8cf180f1acf3f696003ff75c15",
+      "size": 270163
+    },
+    {
       "path": "assets/textures/outgame/comic/tex_comic_thumb_1086_01.png",
       "hash": "7ae292253c3f0488081abed3b117a3a6204e540bba911efe85e25b7614f4c1c7",
       "size": 217238
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_thumb_1087_01.png",
+      "hash": "88bd4c297dfeac9c02deed8de429973e293ab6b53d9c95480834fc6aca3024e2",
+      "size": 246135
+    },
+    {
+      "path": "assets/textures/outgame/comic/tex_comic_thumb_1093_01.png",
+      "hash": "3aa464e9a553efe2ae8551732ff26b5fdd67ce7a48eb72cb1db41d67bc587889",
+      "size": 239228
     },
     {
       "path": "assets/textures/outgame/comic/tex_comic_thumb_1094_01.png",
@@ -35855,8 +35925,8 @@
     },
     {
       "path": "character_system_text_dict.json",
-      "hash": "c9a87796a97cab93817a4ecb0164f3eddef79cd7ad66f6abfa00cf2232a39d67",
-      "size": 2228941
+      "hash": "018cdf8ca0d089562e5c0213e93114e98c7340fab12cbe01a8b535b0bacdf287",
+      "size": 2229502
     },
     {
       "path": "config.json",
