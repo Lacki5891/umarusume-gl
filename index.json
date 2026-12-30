@@ -984,6 +984,11 @@
       "size": 981979
     },
     {
+      "path": "assets/atlas/mapevent/mapevent.png",
+      "hash": "7c24dc3a40d29c271f5354ee349c8b9f241d15e916db6691070dc7507276d524",
+      "size": 327274
+    },
+    {
       "path": "assets/atlas/mission/desktop.ini",
       "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
       "size": 104
@@ -4122,6 +4127,126 @@
       "path": "assets/story/data/00/0000/storytimeline_000000011.json",
       "hash": "25ecbfb2a772f751e516d8c88369a64690c686d2b6d6ffb34244dbc7366d581d",
       "size": 1448
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008001.json",
+      "hash": "cb570a36c5dfe169f5fe82c5c29734eb0d98728c32b534f243945ddec74e80cf",
+      "size": 461
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008002.json",
+      "hash": "aec0f5df5b0169386f9caa21e79811b4b9ad3e88ca305314afb8df6a16bb1184",
+      "size": 439
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008003.json",
+      "hash": "d4d1da4e12a344fe6b39068d8b17795fb1c781f1bcd122cebdc000251103429e",
+      "size": 398
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008004.json",
+      "hash": "20b21d0d4d416f9ecd2a387770f45fb7697c81ad847e337593bfcdd0c36f626f",
+      "size": 441
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008005.json",
+      "hash": "ab7241dcb6bbceda5873656241a5aef46eb6d790460a9c0ba6e96d61e6ec4a36",
+      "size": 432
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008006.json",
+      "hash": "507a336bc4d6f92d5f377f54ed5289d25e225b8090487bf893113d410f0e16d0",
+      "size": 409
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008008.json",
+      "hash": "944ed9a5e036253deb4d75d623ec6eae4e9f94697368e2f1b5c2a7f0032dfe57",
+      "size": 1602
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008009.json",
+      "hash": "aef3ab2b678dcbd50c7577fd104cdd859aab72e845363c2de62c339862543ca8",
+      "size": 1310
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008010.json",
+      "hash": "7a98a06dd561b0115fcf4a961cb7325d0ccfc1b8ca701c16b1767a60582b625e",
+      "size": 1168
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008011.json",
+      "hash": "d70884abfe938b2707f739c71c9da04f81901aadb1c7fe52d0c2f1ff21b84b9f",
+      "size": 1068
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008012.json",
+      "hash": "1812cf105165ebc823be7818f7a0e06185ed2ceb3c24eabdcbaa9ca55dbcfa1b",
+      "size": 1630
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008013.json",
+      "hash": "48227528f44f6cce62fb1c9a7011cf3e5e18817b83dba651732f0449e7e8b2dc",
+      "size": 1011
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008014.json",
+      "hash": "2bd3ecb2ac3d92e09627c2e0c5abf778a8efb910c53bb1c17e128af5b4c0098d",
+      "size": 1155
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008015.json",
+      "hash": "f85ae7463bf1a66e622c88c13f891f1e3d052f050080fd2d1d0e894e3d0ad1a1",
+      "size": 1119
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008016.json",
+      "hash": "847c12a313600b13b9b55cd0a5eb993fb730ce5b47593df8ffa0c8da03dcd950",
+      "size": 1244
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008017.json",
+      "hash": "093ef6f8c65ac6c74d91b77662ce4a610468c99478fdc78be8850d394390fdf0",
+      "size": 1116
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008018.json",
+      "hash": "b48ec026af83008f04ffba97154b7ba9a91ec2964adc2ea40faefe8e0d108aa3",
+      "size": 846
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008019.json",
+      "hash": "e1959f2e2f37155d91adf3f91ae8bef078884a034a6e660f11ba3c932c52fa6d",
+      "size": 987
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008020.json",
+      "hash": "ef3299dd6fbc2b329052eff7861fd94abbbb9172ef997389b3b0df85cb1655f6",
+      "size": 1196
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008021.json",
+      "hash": "5ee607af8169e80d0410803b7fb49f8703dad784093c972db4b4dbe46e77519c",
+      "size": 1281
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008022.json",
+      "hash": "ec88fe2fb0122b92a86e193401aa298039cb859e5e32f83140e3b112a5a33bce",
+      "size": 1162
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008023.json",
+      "hash": "0a8865a24980461bad6799572615f2420fef43be2a87ed80dd553391d583bc44",
+      "size": 1088
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008024.json",
+      "hash": "ed970495cbf9539e41b572ca28bff284983490fc347db7941cd5d3e64a71aa40",
+      "size": 1305
+    },
+    {
+      "path": "assets/story/data/00/0008/storytimeline_000008025.json",
+      "hash": "b095891286ace161a66fc4f947e4111410f2334353283c27ad2ff4b218494ad8",
+      "size": 1102
     },
     {
       "path": "assets/story/data/00/desktop.ini",
@@ -31709,6 +31834,31 @@
       "size": 22970
     },
     {
+      "path": "assets/textures/mapevent/0001/banner_mapevent_text_01.png",
+      "hash": "9824cb5a188239bdba22512bdfec5609cf076f5c4d1f3f50eb3d76598cde3f14",
+      "size": 65712
+    },
+    {
+      "path": "assets/textures/mapevent/0001/banner_mapevent_text_02.png",
+      "hash": "e3d947ce603524b6b4797ac59963165e51bc616030777e538557ebab83ed2c38",
+      "size": 61398
+    },
+    {
+      "path": "assets/textures/mapevent/0001/tex_mapevent_logo_0001.png",
+      "hash": "9a3cc7093dd8f2a843203ec197142bd9acd209df42c19d3e565e633d134427b8",
+      "size": 467693
+    },
+    {
+      "path": "assets/textures/mapevent/0001/tex_mapevent_logo_0001_02.png",
+      "hash": "961d95d7a72b0e7b4b76f740897a30af3c21802c9f6dc3757af4a939848f6fe0",
+      "size": 1114133
+    },
+    {
+      "path": "assets/textures/mapevent/0001/utx_deco_mapevent_completed_0001_01.png",
+      "hash": "92bea625dc885fe46784bd8ddca5ffd146be590461d0e91984ba3aae3e1ae726",
+      "size": 161242
+    },
+    {
       "path": "assets/textures/outgame/banner/desktop.ini",
       "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
       "size": 104
@@ -35990,8 +36140,8 @@
     },
     {
       "path": "localize_dict.json",
-      "hash": "921484d2c4f72abae8500d3adb01daeb77eea7b0d46805d7614fc49d27799245",
-      "size": 323476
+      "hash": "6934ec1742d14ab4f42c865ee62d8268f143e203df40ce53622d034f665eb70e",
+      "size": 325960
     },
     {
       "path": "race_jikkyo_comment_dict.json",
@@ -36010,8 +36160,8 @@
     },
     {
       "path": "text_data_dict.json",
-      "hash": "99412a7ec070b8d80c603cdd9189f90be2e8360ab8494e71b83c849906660113",
-      "size": 3681837
+      "hash": "0b2128c9da1541f2a12549768fc727ff0174eb211a599a2cac2a848f07d5d518",
+      "size": 3977348
     }
   ]
 }
