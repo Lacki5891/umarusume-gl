@@ -1024,11 +1024,6 @@
       "size": 1216471
     },
     {
-      "path": "assets/atlas/racecommon/desktop.ini",
-      "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
-      "size": 104
-    },
-    {
       "path": "assets/atlas/racecommon/racecommon.json",
       "hash": "4de1792ca378401739eb64da40a889c617f9ce38f0ac65f5389c2792c049c830",
       "size": 166
@@ -1144,14 +1139,14 @@
       "size": 1512706
     },
     {
+      "path": "assets/atlas/singlemodescenariovenus/singlemodescenariovenus.png",
+      "hash": "5457414c8453795c896a605d8e62830325ee3154f1f2c306d684e079e8c26c85",
+      "size": 923520
+    },
+    {
       "path": "assets/atlas/singleresult/desktop.ini",
       "hash": "1d2a94ac3ba0609d4f41cafc5115d8fbaa8c195c9f4da647253598152d473dc1",
       "size": 104
-    },
-    {
-      "path": "assets/atlas/singleresult/singleresult — копия.png",
-      "hash": "7451efa4aab176e7435a46ab8a95b765eb05d4d49e38f3d6fa516dc9264cef72",
-      "size": 242186
     },
     {
       "path": "assets/atlas/singleresult/singleresult.json",
